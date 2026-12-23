@@ -15,7 +15,7 @@ services:
       - app-network
 
   backend:
-    image: waleedansarii/cicd-backend:latest
+    image: sadeq123/cicd-backend:latest
     build: 
       context: ./backend
     container_name: backend
@@ -27,7 +27,7 @@ services:
       - app-network
 
   frontend:
-    image: waleedansarii/cicd-frontend:latest
+    image: sadeq123/cicd-frontend:latest
     build: 
       context: ./frontend
     container_name: frontend
